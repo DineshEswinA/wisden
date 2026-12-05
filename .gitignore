@@ -1,0 +1,19 @@
+# Supabase local state and credentials
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# JavaScript app dependencies/build outputs
+node_modules/
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+app/.env.local
+app/.env.*.local
+
+.claude
+.vscode
